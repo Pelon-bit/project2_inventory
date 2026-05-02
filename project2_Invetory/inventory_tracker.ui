@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>InventoryTracker</class>
+ <widget class="QWidget" name="InventoryTracker">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Inventory Tracker</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="title_label">
+     <property name="text">
+      <string>Inventory Tracker</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="item_name_label">
+     <property name="text">
+      <string>Item Name:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="item_name_input">
+     <property name="placeholderText">
+      <string>Enter item name</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="quantity_label">
+     <property name="text">
+      <string>Quantity:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="quantity_input">
+     <property name="placeholderText">
+      <string>Enter quantity</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="category_label">
+     <property name="text">
+      <string>Category:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="category_input">
+     <item>
+      <property name="text">
+       <string>School</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Work</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Home</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Other</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="add_button">
+     <property name="text">
+      <string>Add Item</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="remove_button">
+     <property name="text">
+      <string>Remove Selected Item</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="clear_button">
+     <property name="text">
+      <string>Clear Input</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="inventory_list_label">
+     <property name="text">
+      <string>Inventory List:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QListWidget" name="inventory_list"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="status_label">
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
